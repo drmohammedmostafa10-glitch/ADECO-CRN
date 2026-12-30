@@ -154,9 +154,42 @@ def panel_titles(axes, titles=None):
         ax.set_title(f"({chr(97 + k)}) {t}".rstrip(), loc="left")
 
 
+# Internal method keys -> names printed in the figures (the keys stay unchanged in the saved results).
+DISPLAY = [
+    (" (original ADTL)", ""),
+    ("LSTM raw IQ + gain aug.", "LSTM, raw I/Q + gain aug."),
+    ("ADTL (LSTM)", "LSTM, selected features"),
+    ("ADTL raw IQ", "LSTM, raw I/Q"),
+    ("ADTL all features", "LSTM, all features"),
+]
+
+
+def _rename(s):
+    for old, rep in DISPLAY:
+        s = s.replace(old, rep)
+    return s
+
+
+def _display_names(fig):
+    import matplotlib.text as mtext
+    import matplotlib.ticker as mticker
+    for t in fig.findobj(mtext.Text):
+        s = t.get_text()
+        if _rename(s) != s:
+            t.set_text(_rename(s))
+    for ax in fig.axes:  # tick labels are redrawn from their formatter
+        for axis in (ax.xaxis, ax.yaxis):
+            f = axis.get_major_formatter()
+            if isinstance(f, mticker.FixedFormatter):
+                f.seq = [_rename(str(s)) for s in f.seq]
+            elif isinstance(f, mticker.FuncFormatter):  # set_ticks(..., labels) in recent matplotlib
+                f.func = (lambda g: lambda x, pos=None: _rename(str(g(x, pos))))(f.func)
+
+
 def save(fig, name: str, subdir: str = "figures"):
     out = Path(RESULTS_DIR) / subdir
     ensure_dirs(out)
+    _display_names(fig)
     fig.savefig(out / f"{name}.png", bbox_inches="tight", pad_inches=0.02)
     fig.savefig(out / f"{name}.pdf", bbox_inches="tight", pad_inches=0.02)
     bb = fig.get_tightbbox()

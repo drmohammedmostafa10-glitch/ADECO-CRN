@@ -310,7 +310,7 @@ def hybrid(sub):
     ax.text(0.025, 0.13, "yes: next iteration", fontsize=7.6, color=TEXT2, va="bottom")
     ax.text(0.985, 0.005, "Used for (i) the SU-channel sensing\nassignment (continuous priority matrix;\n"
             "each SU keeps its k highest-priority\nchannels) and (ii) feature selection\n"
-            "for the ADTL baseline (binary mask).", ha="right", va="bottom", fontsize=7.0, color=TEXT2,
+            "for the LSTM baseline (binary mask).", ha="right", va="bottom", fontsize=7.0, color=TEXT2,
             linespacing=1.2)
     plotting.save(fig, "hybrid_optimizer", sub)
 
