@@ -1,0 +1,18 @@
+# data: RadioML 2016.10a is downloaded by the user (CC BY-NC-SA 4.0); processed arrays are rebuilt by step 00
+data/raw/
+data/processed/*
+!data/processed/*_info.json
+# manuscript sources (under review)
+paper/
+# superseded runs, smoke tests and local logs
+results/_superseded_*/
+results/_smoke_tests_not_for_paper/
+results/logs/
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# internal working notes and the audit against the previous manuscript (local only)
+NOTES_internal.md
+results/CLAIMS_*.md
+experiments/09_claims_table.py

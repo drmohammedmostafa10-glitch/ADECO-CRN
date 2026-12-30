@@ -1,0 +1,6 @@
+{
+  "dataset": "RML2016.10a",
+  "seeds": 3,
+  "epochs": 50,
+  "reuse": false
+}

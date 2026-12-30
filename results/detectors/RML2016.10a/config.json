@@ -1,0 +1,32 @@
+{
+  "args": {
+    "dataset": "RML2016.10a",
+    "seeds": 3,
+    "ablation_seeds": 3,
+    "epochs": 50,
+    "batch": 256,
+    "lr": 0.001,
+    "patience": 5,
+    "skip_fs": false,
+    "reuse_fs": false,
+    "reuse_models": false
+  },
+  "mask": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+  ],
+  "features": [
+    "amp",
+    "inst_freq",
+    "log_spectrum"
+  ]
+}

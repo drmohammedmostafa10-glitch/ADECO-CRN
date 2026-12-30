@@ -1,0 +1,6 @@
+{
+  "dataset": "synth_rayleigh",
+  "seeds": 3,
+  "epochs": 50,
+  "reuse": true
+}

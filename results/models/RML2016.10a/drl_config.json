@@ -1,0 +1,53 @@
+{
+  "args": {
+    "dataset": "RML2016.10a",
+    "rounds": 120,
+    "per_round": 16,
+    "duration": 30.0,
+    "updates": 300,
+    "skip_predictor": false,
+    "eval_only": false,
+    "eval_conditions": 200,
+    "dqn_seeds": 5,
+    "reuse_dqn": false
+  },
+  "actions": [
+    [
+      0.3,
+      1
+    ],
+    [
+      0.3,
+      2
+    ],
+    [
+      0.3,
+      3
+    ],
+    [
+      0.5,
+      1
+    ],
+    [
+      0.5,
+      2
+    ],
+    [
+      0.5,
+      3
+    ],
+    [
+      0.7,
+      1
+    ],
+    [
+      0.7,
+      2
+    ],
+    [
+      0.7,
+      3
+    ]
+  ],
+  "n_state": 13
+}

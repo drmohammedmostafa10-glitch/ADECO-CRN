@@ -1,0 +1,25 @@
+{
+  "machine": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "python": "3.12.10",
+  "cpu_count": 24,
+  "blas_threads": "1",
+  "duration_s": 40.0,
+  "seeds": 3,
+  "n_ch": 10,
+  "hap": {
+    "max_fe": 1500,
+    "pop": 20
+  },
+  "lstm_hidden": 32,
+  "dqn_macs": 5504,
+  "budgets_ms": {
+    "fusion": 0.2,
+    "plan": 10.0,
+    "trust": 10.0,
+    "predictor": 10.0,
+    "dqn": 500.0,
+    "pd_update": 1000.0,
+    "hap": 500.0,
+    "hap_all": 20000.0
+  }
+}

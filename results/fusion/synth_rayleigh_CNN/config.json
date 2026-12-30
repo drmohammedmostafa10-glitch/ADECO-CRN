@@ -1,0 +1,8 @@
+{
+  "dataset": "synth_rayleigh",
+  "detector": "CNN",
+  "n_su": 20,
+  "slots": 3000,
+  "runs": 30,
+  "bands": "700/10,2400/20,3500/40"
+}

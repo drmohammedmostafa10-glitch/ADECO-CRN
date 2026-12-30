@@ -1,0 +1,8 @@
+{
+  "dataset": "RML2016.10a",
+  "protocols": "snr_up,snr_down,modulation",
+  "fracs": "0.01,0.1",
+  "seeds": 3,
+  "epochs": 50,
+  "backbone": "cnn"
+}

@@ -1,0 +1,7 @@
+{
+  "dataset": "RML2016.10a",
+  "sweeps": "load,nsu,activity,channel,harvest",
+  "runs": 30,
+  "duration": 100.0,
+  "jobs": -2
+}

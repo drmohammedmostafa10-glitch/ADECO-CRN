@@ -1,0 +1,11 @@
+{
+  "dataset": "synth_rayleigh",
+  "kinds": "ablation,same_det,sensitivity,tradeoff,byzantine",
+  "runs": 30,
+  "duration": 100.0,
+  "jobs": -2,
+  "best_fixed_action": [
+    0.7,
+    2
+  ]
+}

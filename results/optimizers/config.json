@@ -1,0 +1,8 @@
+{
+  "runs": 30,
+  "dim": 30,
+  "pop": 30,
+  "max_fe": 30000,
+  "algos": "HAP,HAP-A,AVOA,PSO,GWO,HAP-seq",
+  "jobs": 20
+}

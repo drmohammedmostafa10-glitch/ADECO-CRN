@@ -1,0 +1,31 @@
+{
+  "global_optimum": {
+    "code": 1088,
+    "k": 2,
+    "acc": 0.7275,
+    "pfa": 0.17604208822339135,
+    "fitness": 0.7513256732644127,
+    "features": [
+      "inst_freq",
+      "autocorr"
+    ]
+  },
+  "chosen_by_HAP_seed0": {
+    "code": 1088,
+    "k": 2,
+    "acc": 0.7275,
+    "pfa": 0.17604208822339135,
+    "fitness": 0.7513256732644127,
+    "features": [
+      "inst_freq",
+      "autocorr"
+    ]
+  },
+  "all_features": {
+    "code": 2047,
+    "k": 11,
+    "acc": 0.732,
+    "pfa": 0.169566976932416,
+    "fitness": 0.7150866046135167
+  }
+}

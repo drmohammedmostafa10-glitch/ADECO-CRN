@@ -1,0 +1,2 @@
+detector,seed,epoch_of_collapse,best_val_loss_before,pd_-14dB_without_guard,pd_-10dB_without_guard
+ADTL (LSTM),2,4,0.4242231845855713,0.032,0.1705
