@@ -1,5 +1,7 @@
 # ADECO-CRN
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25790872.svg)](https://doi.org/10.5281/zenodo.25790872)
+
 Code, results and figures for **ADECO-CRN: An Adaptive Deep-Learning Framework for Energy-Efficient and
 Byzantine-Resilient Cooperative Spectrum Sensing in Cognitive Radio Networks**.
 
@@ -187,4 +189,14 @@ Methods differ in line style and marker as well as colour, so the figures remain
 The code is released under the MIT licence (`LICENSE`). RadioML 2016.10a is © DeepSig Inc. and licensed under
 CC BY-NC-SA 4.0; it is not included here.
 
-A citation and the Zenodo DOI will be added after publication.
+The code and the results are archived on Zenodo:
+
+- version used in the paper (v1.0.0): [10.5281/zenodo.25790872](https://doi.org/10.5281/zenodo.25790872);
+- all versions: [10.5281/zenodo.25790871](https://doi.org/10.5281/zenodo.25790871).
+
+To cite the code:
+
+> Ahmed, M. M., Gomaa, I. A., Abd Elminaam, D. S., Alifan, B., & Abdelnapi, N. M. M. (2026). *ADECO-CRN: code,
+> results and figures* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25790872
+
+The citation of the paper will be added after publication.
