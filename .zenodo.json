@@ -1,0 +1,41 @@
+{
+  "title": "ADECO-CRN: code, results and figures for \"ADECO-CRN: An Adaptive Deep-Learning Framework for Energy-Efficient and Byzantine-Resilient Cooperative Spectrum Sensing in Cognitive Radio Networks\"",
+  "upload_type": "software",
+  "description": "<p>Reference implementation and complete results of ADECO-CRN, a cooperative spectrum-sensing framework for cognitive radio networks. It combines a compact CNN detector on raw I/Q samples, an LSTM predictor of primary-user activity, group-based sensing schedules selected by a double DQN, a hybrid AVOA-PSO sensing assignment and trust-weighted Chair-Varshney fusion with a report-rate consistency factor.</p><p>The repository contains the slot-level network simulator, every experiment step, the construction of a leak-free noise-only class for RadioML 2016.10a, the final results on RadioML 2016.10a and on a synthetic flat-Rayleigh data set, trained models, and all figures of the paper. RadioML 2016.10a itself is not included; it is available from DeepSig Inc. under CC BY-NC-SA 4.0.</p>",
+  "creators": [
+    {
+      "name": "Ahmed, Mohammed M.",
+      "affiliation": "Sohar University, Sohar, Oman; University of Sadat City, Egypt"
+    },
+    {
+      "name": "Gomaa, Ibrahim A.",
+      "affiliation": "Sohar University, Sohar, Oman; Al-Obour High Institute for Management and Informatics, Cairo, Egypt"
+    },
+    {
+      "name": "Abd Elminaam, Diaa Salama",
+      "affiliation": "Sohar University, Sohar, Oman"
+    },
+    {
+      "name": "Alifan, Belal",
+      "affiliation": "Sohar University, Sohar, Oman"
+    },
+    {
+      "name": "Abdelnapi, Noha M. M.",
+      "affiliation": "Suez University, Suez, Egypt"
+    }
+  ],
+  "keywords": [
+    "cognitive radio networks",
+    "cooperative spectrum sensing",
+    "Byzantine attacks",
+    "trust-based fusion",
+    "deep learning",
+    "RadioML",
+    "deep reinforcement learning",
+    "PU activity prediction",
+    "energy efficiency",
+    "metaheuristic optimisation"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}

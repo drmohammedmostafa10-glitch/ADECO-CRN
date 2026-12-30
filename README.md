@@ -182,9 +182,9 @@ Every figure is saved as a PNG (300 dpi) and as a vector PDF at its print size:
 
 Methods differ in line style and marker as well as colour, so the figures remain readable in grayscale.
 
-## Data licence and citation
+## Licence and citation
 
-The code and results in this repository belong to the authors of the paper. RadioML 2016.10a is © DeepSig Inc.
-and is licensed under CC BY-NC-SA 4.0.
+The code is released under the MIT licence (`LICENSE`). RadioML 2016.10a is © DeepSig Inc. and licensed under
+CC BY-NC-SA 4.0; it is not included here.
 
-A citation will be added after publication.
+A citation and the Zenodo DOI will be added after publication.
